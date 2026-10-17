@@ -2,6 +2,29 @@
 
 All notable changes to `social-interactions` will be documented in this file
 
+## 2.0.0 - 2026-10-17
+
+### What's Changed
+
+feat: add Laravel 13 support and move to the toneflix vendor
+
+- Renamed the package from `toneflix-code/social-interactions` to `toneflix/social-interactions`
+- Renamed the namespace from `ToneflixCode\SocialInteractions` to `Toneflix\SocialInteractions`
+- Require PHP `^8.3|^8.4` and Illuminate `^12.0|^13.0`
+- Upgraded dev tooling to Testbench `^10.11|^11.1` and Pest `^4`
+- Updated the README and CI matrix for Laravel 12 and 13
+
+#### Upgrading
+
+```bash
+composer remove toneflix-code/social-interactions
+composer require toneflix/social-interactions:^2.0
+
+```
+Then replace `ToneflixCode\SocialInteractions` with `Toneflix\SocialInteractions` in your imports and published config. This release requires Laravel 12 or 13 and PHP 8.3 or later.
+
+**Full Changelog**: https://github.com/toneflix/laravel-social-interactions/compare/1.1.1...2.0.0
+
 ## 1.1.1 - 2025-08-13
 
 **Full Changelog**: https://github.com/toneflix/laravel-social-interactions/compare/1.1.0...1.1.1
