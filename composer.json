@@ -31,6 +31,7 @@
         "fakerphp/faker": "^1.24",
         "illuminate/contracts": "^12.0|^13.0",
         "imanghafoori/php-imports-analyzer": "^1.1",
+        "larastan/larastan": "^3.0",
         "laravel/pint": "^1.22",
         "orchestra/testbench": "^10.11|^11.1",
         "pestphp/pest": "^4.4",

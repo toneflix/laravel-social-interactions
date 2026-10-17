@@ -1,0 +1,541 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^PHPDoc tag @param for parameter \$model with type Illuminate\\Database\\Eloquent\\Model\|Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions is not subtype of native type Illuminate\\Database\\Eloquent\\Model\.$#'
+			identifier: parameter.phpDocType
+			count: 1
+			path: src/Exception/InvalidInteractionException.php
+
+		-
+			message: '#^Parameter \$model of method Toneflix\\SocialInteractions\\Exception\\InvalidInteractionException\:\:message\(\) has invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: parameter.trait
+			count: 1
+			path: src/Exception/InvalidInteractionException.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:deleteSavedSocialList\(\) parameter \#1 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:giveVote\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:giveVote\(\) parameter \#2 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:isDisliked\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:isDisliked\(\) parameter \#2 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:isLiked\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:isLiked\(\) parameter \#2 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:isReacted\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:isReacted\(\) parameter \#2 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:isSaved\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:isSaved\(\) parameter \#2 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:isVoted\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:isVoted\(\) parameter \#2 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:leaveReaction\(\) parameter \#1 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:modelInteraction\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:modelInteraction\(\) parameter \#2 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:react\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:react\(\) parameter \#2 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:savedSocialInteracts\(\) parameter \#1 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:socialInteractionData\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:socialInteractionData\(\) parameter \#2 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:socialInteractionSaves\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:socialInteractions\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:socialInteracts\(\) parameter \#1 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:toggleSave\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:toggleSave\(\) parameter \#2 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:toggleSaveToList\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\Facades\\SocialInteractions\:\:toggleSaveToList\(\) parameter \#2 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/Facades/SocialInteractions.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$liked\.$#'
+			identifier: property.notFound
+			count: 1
+			path: src/Models/Casts/Reaction.php
+
+		-
+			message: '#^Method Toneflix\\SocialInteractions\\Models\\Casts\\Reaction\:\:set\(\) should return string\|null but returns int\.$#'
+			identifier: return.type
+			count: 1
+			path: src/Models/Casts/Reaction.php
+
+		-
+			message: '#^Access to an undefined property Toneflix\\SocialInteractions\\Models\\SocialInteraction\:\:\$disliked\.$#'
+			identifier: property.notFound
+			count: 1
+			path: src/Models/SocialInteraction.php
+
+		-
+			message: '#^Access to an undefined property Toneflix\\SocialInteractions\\Models\\SocialInteraction\:\:\$liked\.$#'
+			identifier: property.notFound
+			count: 3
+			path: src/Models/SocialInteraction.php
+
+		-
+			message: '#^Access to an undefined property Toneflix\\SocialInteractions\\Models\\SocialInteraction\:\:\$reaction\.$#'
+			identifier: property.notFound
+			count: 1
+			path: src/Models/SocialInteraction.php
+
+		-
+			message: '#^Access to an undefined property Toneflix\\SocialInteractions\\Models\\SocialInteraction\:\:\$saved\.$#'
+			identifier: property.notFound
+			count: 2
+			path: src/Models/SocialInteraction.php
+
+		-
+			message: '#^Access to an undefined property Toneflix\\SocialInteractions\\Models\\SocialInteraction\:\:\$votes\.$#'
+			identifier: property.notFound
+			count: 2
+			path: src/Models/SocialInteraction.php
+
+		-
+			message: '#^Access to property \$id on an unknown class Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: class.notFound
+			count: 5
+			path: src/Models/SocialInteraction.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\:\:whereDisliked\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/Models/SocialInteraction.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\:\:whereInteractorType\(\)\.$#'
+			identifier: method.notFound
+			count: 5
+			path: src/Models/SocialInteraction.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\:\:whereLiked\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: src/Models/SocialInteraction.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\:\:whereSaved\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/Models/SocialInteraction.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\<Illuminate\\Database\\Eloquent\\Model\>\:\:whereListName\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/Models/SocialInteraction.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Model\:\:socialInteractions\(\)\.$#'
+			identifier: method.notFound
+			count: 4
+			path: src/Models/SocialInteraction.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Support\\Stringable\:\:pastTense\(\)\.$#'
+			identifier: method.notFound
+			count: 5
+			path: src/Models/SocialInteraction.php
+
+		-
+			message: '#^Call to method getMorphClass\(\) on an unknown class Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: class.notFound
+			count: 5
+			path: src/Models/SocialInteraction.php
+
+		-
+			message: '#^PHPDoc type array\<int, string\> of property Toneflix\\SocialInteractions\\Models\\SocialInteraction\:\:\$fillable is not covariant with PHPDoc type list\<string\> of overridden property Illuminate\\Database\\Eloquent\\Model\:\:\$fillable\.$#'
+			identifier: property.phpDocType
+			count: 1
+			path: src/Models/SocialInteraction.php
+
+		-
+			message: '#^Parameter \$interactor of method Toneflix\\SocialInteractions\\Models\\SocialInteraction\:\:scopeFilterSaved\(\) has invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: parameter.trait
+			count: 1
+			path: src/Models/SocialInteraction.php
+
+		-
+			message: '#^Parameter \$interactor of method Toneflix\\SocialInteractions\\Models\\SocialInteraction\:\:scopeIsDisliked\(\) has invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: parameter.trait
+			count: 1
+			path: src/Models/SocialInteraction.php
+
+		-
+			message: '#^Parameter \$interactor of method Toneflix\\SocialInteractions\\Models\\SocialInteraction\:\:scopeIsLiked\(\) has invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: parameter.trait
+			count: 1
+			path: src/Models/SocialInteraction.php
+
+		-
+			message: '#^Parameter \$interactor of method Toneflix\\SocialInteractions\\Models\\SocialInteraction\:\:scopeIsReacted\(\) has invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: parameter.trait
+			count: 1
+			path: src/Models/SocialInteraction.php
+
+		-
+			message: '#^Parameter \$interactor of method Toneflix\\SocialInteractions\\Models\\SocialInteraction\:\:scopeIsVoted\(\) has invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: parameter.trait
+			count: 1
+			path: src/Models/SocialInteraction.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$saved\.$#'
+			identifier: property.notFound
+			count: 1
+			path: src/Models/SocialInteractionSave.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\:\:whereListName\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/Models/SocialInteractionSave.php
+
+		-
+			message: '#^PHPDoc type array of property Toneflix\\SocialInteractions\\Models\\SocialInteractionSave\:\:\$attributes is not covariant with PHPDoc type array\<string, mixed\> of overridden property Illuminate\\Database\\Eloquent\\Model\:\:\$attributes\.$#'
+			identifier: property.phpDocType
+			count: 1
+			path: src/Models/SocialInteractionSave.php
+
+		-
+			message: '#^PHPDoc type array\<int, string\> of property Toneflix\\SocialInteractions\\Models\\SocialInteractionSave\:\:\$fillable is not covariant with PHPDoc type list\<string\> of overridden property Illuminate\\Database\\Eloquent\\Model\:\:\$fillable\.$#'
+			identifier: property.phpDocType
+			count: 1
+			path: src/Models/SocialInteractionSave.php
+
+		-
+			message: '#^Method Toneflix\\SocialInteractions\\SocialInteractions\:\:__call\(\) with return type void returns mixed but should not return anything\.$#'
+			identifier: return.void
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:deleteSavedSocialList\(\) parameter \#1 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:giveVote\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:giveVote\(\) parameter \#2 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:isDisliked\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:isDisliked\(\) parameter \#2 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:isLiked\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:isLiked\(\) parameter \#2 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:isReacted\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:isReacted\(\) parameter \#2 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:isSaved\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:isSaved\(\) parameter \#2 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:isVoted\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:isVoted\(\) parameter \#2 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:leaveReaction\(\) parameter \#1 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:modelInteraction\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:modelInteraction\(\) parameter \#2 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:react\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:react\(\) parameter \#2 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:savedSocialInteracts\(\) parameter \#1 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:socialInteractionData\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:socialInteractionData\(\) parameter \#2 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:socialInteractionSaves\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:socialInteractions\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:socialInteracts\(\) parameter \#1 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:toggleSave\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:toggleSave\(\) parameter \#2 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:toggleSaveToList\(\) parameter \#1 \$interactable contains invalid type Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^PHPDoc tag @method for method Toneflix\\SocialInteractions\\SocialInteractions\:\:toggleSaveToList\(\) parameter \#2 \$interactor contains invalid type Toneflix\\SocialInteractions\\Traits\\CanSocialInteract\.$#'
+			identifier: methodTag.trait
+			count: 1
+			path: src/SocialInteractions.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Support\\Stringable\:\:pastTense\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/SocialInteractionsServiceProvider.php
+
+		-
+			message: '#^Right side of \|\| is always false\.$#'
+			identifier: booleanOr.rightAlwaysFalse
+			count: 1
+			path: src/SocialInteractionsServiceProvider.php
+
+		-
+			message: '#^Trait Toneflix\\SocialInteractions\\Traits\\CanSocialInteract is used zero times and is not analysed\.$#'
+			identifier: trait.unused
+			count: 1
+			path: src/Traits/CanSocialInteract.php
+
+		-
+			message: '#^Trait Toneflix\\SocialInteractions\\Traits\\HasSocialInteractions is used zero times and is not analysed\.$#'
+			identifier: trait.unused
+			count: 1
+			path: src/Traits/HasSocialInteractions.php
+
+		-
+			message: '#^Trait Toneflix\\SocialInteractions\\Traits\\SocialInteractible is used zero times and is not analysed\.$#'
+			identifier: trait.unused
+			count: 1
+			path: src/Traits/SocialInteractible.php
