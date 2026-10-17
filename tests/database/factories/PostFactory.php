@@ -1,9 +1,9 @@
 <?php
 
-namespace ToneflixCode\SocialInteractions\Tests\Database\Factories;
+namespace Toneflix\SocialInteractions\Tests\Database\Factories;
 
 use Illuminate\Database\Eloquent\Factories\Factory;
-use ToneflixCode\SocialInteractions\Tests\Models\Post;
+use Toneflix\SocialInteractions\Tests\Models\Post;
 
 class PostFactory extends Factory
 {

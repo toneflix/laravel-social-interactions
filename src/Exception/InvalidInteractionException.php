@@ -1,9 +1,9 @@
 <?php
 
-namespace ToneflixCode\SocialInteractions\Exception;
+namespace Toneflix\SocialInteractions\Exception;
 
 use Illuminate\Database\Eloquent\Model;
-use ToneflixCode\SocialInteractions\Traits\HasSocialInteractions;
+use Toneflix\SocialInteractions\Traits\HasSocialInteractions;
 
 /**
  * Exception thrown when attempting to interact with a model that does not
@@ -17,7 +17,7 @@ final class InvalidInteractionException extends \Exception
     public static function message(Model $model): self
     {
         return new self(
-            $model->getMorphClass().' is not using the ToneflixCode\SocialInteractions\Traits\HasSocialInteractions trait'
+            $model->getMorphClass().' is not using the Toneflix\SocialInteractions\Traits\HasSocialInteractions trait'
         );
     }
 

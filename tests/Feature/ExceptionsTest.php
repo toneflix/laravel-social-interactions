@@ -1,11 +1,11 @@
 <?php
 
-use ToneflixCode\SocialInteractions\Exception\InvalidInteractionException;
-use ToneflixCode\SocialInteractions\Tests\Models\Post;
+use Toneflix\SocialInteractions\Exception\InvalidInteractionException;
+use Toneflix\SocialInteractions\Tests\Models\Post;
 
 it('throws exception when attempting to interact with an invalid model', function () {
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
 
     config(['social-interactions.enable_reactions' => false]);
 
@@ -14,7 +14,7 @@ it('throws exception when attempting to interact with an invalid model', functio
 
 it('throws exception if saving to list when saving to list is disabled', function () {
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
     $post = Post::factory()->create();
 
     $post->toggleSaveToList($user, true, 'default');
@@ -22,14 +22,14 @@ it('throws exception if saving to list when saving to list is disabled', functio
 
 it('throws exception if disliking when dislikes are disabled', function () {
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
 
     $user->leaveReaction(Post::factory()->create(), 'dislike');
 })->throws(InvalidInteractionException::class, 'Dislike are disabled.');
 
 it('throws exception if reacting when reactions are disabled', function () {
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
 
     $user->leaveReaction(Post::factory()->create(), 'love');
 })->throws(InvalidInteractionException::class, 'Reactions are disabled.');

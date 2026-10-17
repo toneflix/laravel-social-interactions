@@ -1,12 +1,12 @@
 <?php
 
-use ToneflixCode\SocialInteractions\Tests\Models\Post;
+use Toneflix\SocialInteractions\Tests\Models\Post;
 
 test('can react "like" to item', function () {
 
     config(['social-interactions.enable_reactions' => true]);
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
 
     $r1 = $user->leaveReaction(Post::factory()->create(), 1);
     $r2 = $user->leaveReaction(Post::factory()->create(), 'like');
@@ -18,7 +18,7 @@ test('can react "like" to item', function () {
 test('can react "love" to item', function () {
     config(['social-interactions.enable_reactions' => true]);
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
 
     $r1 = $user->leaveReaction(Post::factory()->create(), 2);
     $r2 = $user->leaveReaction(Post::factory()->create(), 'love');
@@ -31,7 +31,7 @@ test('can react "haha" to item', function () {
 
     config(['social-interactions.enable_reactions' => true]);
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
 
     $r1 = $user->leaveReaction(Post::factory()->create(), 3);
     $r2 = $user->leaveReaction(Post::factory()->create(), 'haha');
@@ -44,7 +44,7 @@ test('can react "wow" to item', function () {
 
     config(['social-interactions.enable_reactions' => true]);
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
 
     $r1 = $user->leaveReaction(Post::factory()->create(), 4);
     $r2 = $user->leaveReaction(Post::factory()->create(), 'wow');
@@ -57,7 +57,7 @@ test('can react "sad" to item', function () {
 
     config(['social-interactions.enable_reactions' => true]);
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
 
     $r1 = $user->leaveReaction(Post::factory()->create(), 5);
     $r2 = $user->leaveReaction(Post::factory()->create(), 'sad');
@@ -70,7 +70,7 @@ test('can react "angry" to item', function () {
 
     config(['social-interactions.enable_reactions' => true]);
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
 
     $r1 = $user->leaveReaction(Post::factory()->create(), 6);
     $r2 = $user->leaveReaction(Post::factory()->create(), 'angry');

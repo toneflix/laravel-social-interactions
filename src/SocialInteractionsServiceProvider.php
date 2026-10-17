@@ -1,6 +1,6 @@
 <?php
 
-namespace ToneflixCode\SocialInteractions;
+namespace Toneflix\SocialInteractions;
 
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\ServiceProvider;

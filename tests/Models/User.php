@@ -1,10 +1,10 @@
 <?php
 
-namespace ToneflixCode\SocialInteractions\Tests\Models;
+namespace Toneflix\SocialInteractions\Tests\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
-use ToneflixCode\SocialInteractions\Traits\CanSocialInteract;
+use Toneflix\SocialInteractions\Traits\CanSocialInteract;
 
 class User extends Authenticatable
 {

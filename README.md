@@ -1,9 +1,9 @@
 # Laravel Social Interactions (Save, Votes, Like, Dislike, React)
 
 [![Test & Lint](https://github.com/toneflix/laravel-social-interactions/actions/workflows/run-tests.yml/badge.svg?branch=main)](https://github.com/toneflix/laravel-social-interactions/actions/workflows/run-tests.yml)
-[![Latest Stable Version](https://img.shields.io/packagist/v/toneflix-code/social-interactions.svg?style=flat-square&label=Latest+Stable+Version)](https://packagist.org/packages/toneflix-code/social-interactions) [![Total Downloads](https://img.shields.io/packagist/dt/toneflix-code/social-interactions.svg?style=flat-square)](https://packagist.org/packages/toneflix-code/social-interactions) [![Latest Unstable Version](https://img.shields.io/packagist/v/toneflix-code/social-interactions.svg?include_prereleases&style=flat-square&label=Latest+Unstable+Version)](https://packagist.org/packages/toneflix-code/social-interactions) [![License](https://img.shields.io/github/license/toneflix/laravel-social-interactions
-)](https://packagist.org/packages/toneflix-code/social-interactions) [![PHP Version Require](https://img.shields.io/packagist/dependency-v/toneflix-code/social-interactions/php
-)](https://packagist.org/packages/toneflix-code/social-interactions)
+[![Latest Stable Version](https://img.shields.io/packagist/v/toneflix/social-interactions.svg?style=flat-square&label=Latest+Stable+Version)](https://packagist.org/packages/toneflix/social-interactions) [![Total Downloads](https://img.shields.io/packagist/dt/toneflix/social-interactions.svg?style=flat-square)](https://packagist.org/packages/toneflix/social-interactions) [![Latest Unstable Version](https://img.shields.io/packagist/v/toneflix/social-interactions.svg?include_prereleases&style=flat-square&label=Latest+Unstable+Version)](https://packagist.org/packages/toneflix/social-interactions) [![License](https://img.shields.io/github/license/toneflix/laravel-social-interactions
+)](https://packagist.org/packages/toneflix/social-interactions) [![PHP Version Require](https://img.shields.io/packagist/dependency-v/toneflix/social-interactions/php
+)](https://packagist.org/packages/toneflix/social-interactions)
 [![codecov](https://codecov.io/gh/toneflix/laravel-social-interactions/graph/badge.svg?token=WJfyCnmcZS)](https://codecov.io/gh/toneflix/laravel-social-interactions)
 
 <!-- ![GitHub Actions](https://github.com/toneflix/laravel-social-interactions/actions/workflows/run-tests.yml/badge.svg) -->
@@ -48,7 +48,7 @@ Laravel Social Interactions adds to your project the ability to create social in
 1. Install the package via composer:
 
     ```bash
-    composer require toneflix-code/social-interactions
+    composer require toneflix/social-interactions
     ```
 
 2. Publish resources (migrations and config files) \[Optional\]:
@@ -82,13 +82,13 @@ Laravel automatically discovers and publishes service providers but optionally a
 In the $providers array add the service providers for this package.
 
 ```php
-ToneflixCode\SocialInteractions\SocialInteractionsServiceProvider::class
+Toneflix\SocialInteractions\SocialInteractionsServiceProvider::class
 ```
 
 Add the facade of this package to the $aliases array.
 
 ```php
-'SocialInteraction' => ToneflixCode\SocialInteractions\Facades\SocialInteraction::class
+'SocialInteraction' => Toneflix\SocialInteractions\Facades\SocialInteraction::class
 ```
 
 ## Configuration
@@ -97,14 +97,14 @@ If you published
 
 ## Usage
 
-For a model to be able to interact with other models, it has to be using the `ToneflixCode\SocialInteractions\Traits\CanSocialInteract` trait.
+For a model to be able to interact with other models, it has to be using the `Toneflix\SocialInteractions\Traits\CanSocialInteract` trait.
 
 ```php
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
-use ToneflixCode\SocialInteractions\Traits\CanSocialInteract;
+use Toneflix\SocialInteractions\Traits\CanSocialInteract;
 
 class User extends Authenticatable
 {
@@ -113,14 +113,14 @@ class User extends Authenticatable
 }
 ```
 
-Also the model which is to be intracted with will implement the `ToneflixCode\SocialInteractions\Traits\HasSocialInteractions` trait.
+Also the model which is to be intracted with will implement the `Toneflix\SocialInteractions\Traits\HasSocialInteractions` trait.
 
 ```php
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
-use ToneflixCode\SocialInteractions\Traits\HasSocialInteractions;
+use Toneflix\SocialInteractions\Traits\HasSocialInteractions;
 
 class Post extends Model
 {

@@ -1,15 +1,15 @@
 <?php
 
-namespace ToneflixCode\SocialInteractions\Facades;
+namespace Toneflix\SocialInteractions\Facades;
 
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\MorphMany;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\Facade;
-use ToneflixCode\SocialInteractions\Models\SocialInteraction;
-use ToneflixCode\SocialInteractions\Models\SocialInteractionSave;
-use ToneflixCode\SocialInteractions\Traits\CanSocialInteract;
-use ToneflixCode\SocialInteractions\Traits\HasSocialInteractions;
+use Toneflix\SocialInteractions\Models\SocialInteraction;
+use Toneflix\SocialInteractions\Models\SocialInteractionSave;
+use Toneflix\SocialInteractions\Traits\CanSocialInteract;
+use Toneflix\SocialInteractions\Traits\HasSocialInteractions;
 
 /**
  * @method static SocialInteraction leaveReaction(Model|CanSocialInteract $interactor, Model $interactable, int|string|bool $reaction) Leave a reaction on a model

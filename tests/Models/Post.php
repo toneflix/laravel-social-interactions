@@ -1,10 +1,10 @@
 <?php
 
-namespace ToneflixCode\SocialInteractions\Tests\Models;
+namespace Toneflix\SocialInteractions\Tests\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
-use ToneflixCode\SocialInteractions\Traits\HasSocialInteractions;
+use Toneflix\SocialInteractions\Traits\HasSocialInteractions;
 
 class Post extends Model
 {

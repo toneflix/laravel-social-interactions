@@ -1,6 +1,6 @@
 <?php
 
-namespace ToneflixCode\SocialInteractions;
+namespace Toneflix\SocialInteractions;
 
 final class Helpers
 {

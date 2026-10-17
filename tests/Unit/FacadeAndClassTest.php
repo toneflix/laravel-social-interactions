@@ -1,11 +1,11 @@
 <?php
 
-use ToneflixCode\SocialInteractions\Facades\SocialInteractions;
-use ToneflixCode\SocialInteractions\Tests\Models\Post;
+use Toneflix\SocialInteractions\Facades\SocialInteractions;
+use Toneflix\SocialInteractions\Tests\Models\Post;
 
 test('can like item', function () {
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
 
     config(['social-interactions.enable_reactions' => false]);
 
@@ -20,7 +20,7 @@ test('can like item', function () {
 
 test('can save item', function () {
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
     $post = Post::factory()->create();
 
     $r1 = SocialInteractions::toggleSave($post, $user);
@@ -33,7 +33,7 @@ test('can save item to list', function () {
 
     config(['social-interactions.enable_save_lists' => true]);
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
     $post = Post::factory()->create();
     $list = 'default';
 
@@ -47,7 +47,7 @@ test('can unsave item from list', function () {
 
     config(['social-interactions.enable_save_lists' => true]);
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
     $post = Post::factory()->create();
     $list = 'default';
 
@@ -64,7 +64,7 @@ test('can delete a saved list', function () {
 
     config(['social-interactions.enable_save_lists' => true]);
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
 
     Post::factory()->create()->toggleSaveToList($user, true, 'reusable');
     Post::factory()->create()->toggleSaveToList($user, true, 'reusable');

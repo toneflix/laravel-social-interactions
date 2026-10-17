@@ -1,6 +1,6 @@
 <?php
 
-namespace ToneflixCode\SocialInteractions\Traits;
+namespace Toneflix\SocialInteractions\Traits;
 
 trait SocialInteractible
 {

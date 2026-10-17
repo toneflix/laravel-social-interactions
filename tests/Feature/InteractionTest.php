@@ -1,12 +1,12 @@
 <?php
 
 use Illuminate\Support\Facades\Event;
-use ToneflixCode\SocialInteractions\Events\SocialInteractionDone;
-use ToneflixCode\SocialInteractions\Tests\Models\Post;
+use Toneflix\SocialInteractions\Events\SocialInteractionDone;
+use Toneflix\SocialInteractions\Tests\Models\Post;
 
 test('can like item', function () {
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
 
     config(['social-interactions.enable_reactions' => false]);
 
@@ -21,7 +21,7 @@ test('can like item', function () {
 
 test('can unlike item', function () {
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
 
     config(['social-interactions.enable_reactions' => false]);
 
@@ -36,7 +36,7 @@ test('can dislike item', function () {
 
     config(['social-interactions.enable_dislikes' => true]);
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
 
     $r1 = $user->leaveReaction(Post::factory()->create(), 'dislike');
 
@@ -47,7 +47,7 @@ test('can undislike item', function () {
 
     config(['social-interactions.enable_dislikes' => true]);
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
     $post = Post::factory()->create();
 
     $r1 = $user->leaveReaction($post, 'dislike');
@@ -60,7 +60,7 @@ test('can undislike item', function () {
 
 test('can vote item', function () {
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
     $post = Post::factory()->create();
 
     $r1 = $post->giveVote($user);
@@ -73,7 +73,7 @@ test('can unvote item', function () {
 
     config(['social-interactions.enable_unvote' => true]);
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
     $post = Post::factory()->create();
 
     $r1 = $post->giveVote($user);
@@ -88,7 +88,7 @@ test('can vote item multiple times', function () {
 
     config(['social-interactions.multiple_votes' => true]);
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
     $post = Post::factory()->create();
 
     $post->giveVote($user);
@@ -102,7 +102,7 @@ test('can vote item multiple times', function () {
 
 test('Uses only one interaction model', function () {
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
     $post = Post::factory()->create();
 
     $r1 = $user->leaveReaction($post, 1);
@@ -114,7 +114,7 @@ test('Uses only one interaction model', function () {
 test('SocialInteractionDone event is dispatched', function () {
     Event::fake([SocialInteractionDone::class]);
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
 
     $user->leaveReaction(Post::factory()->create(), true);
 
@@ -131,25 +131,25 @@ test('Is able to generate interaction data for the model', function () {
         'social-interactions.multiple_votes' => true,
     ]);
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
     $post = Post::factory()->create();
 
     $user->leaveReaction($post, 'like');
     $post->toggleSave($user, true);
     $post->giveVote($user);
 
-    $user2 = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user2 = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
     $user2->leaveReaction($post, 'love');
     $post->giveVote($user2);
     $post->giveVote($user2);
 
-    $user3 = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user3 = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
     $user3->leaveReaction($post, 'dislike');
     $post->giveVote($user3);
     $post->giveVote($user3);
     $post->giveVote($user3);
 
-    $user4 = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user4 = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
     $user4->leaveReaction($post, 'like');
 
     expect(isset($post->socialInteractionData($user3)['votes']))->toBeTrue();
@@ -164,19 +164,19 @@ test('Is able to generate interaction data for the model without a user', functi
         'social-interactions.multiple_votes' => true,
     ]);
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
     $post = Post::factory()->create();
 
     $user->leaveReaction($post, 'like');
     $post->toggleSave($user, true);
     $post->giveVote($user);
 
-    $user2 = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user2 = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
     $user2->leaveReaction($post, 'love');
     $post->giveVote($user2);
     $post->giveVote($user2);
 
-    $user4 = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user4 = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
     $user4->leaveReaction($post, 'like');
 
     expect(isset($post->socialInteractionData()['votes']))->toBeTrue();

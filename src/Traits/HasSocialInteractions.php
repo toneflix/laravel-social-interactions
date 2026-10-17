@@ -1,14 +1,14 @@
 <?php
 
-namespace ToneflixCode\SocialInteractions\Traits;
+namespace Toneflix\SocialInteractions\Traits;
 
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\MorphMany;
 use Illuminate\Support\Collection;
-use ToneflixCode\SocialInteractions\Events\SocialInteractionDone;
-use ToneflixCode\SocialInteractions\Exception\InvalidInteractionException;
-use ToneflixCode\SocialInteractions\Models\SocialInteraction;
-use ToneflixCode\SocialInteractions\Models\SocialInteractionSave;
+use Toneflix\SocialInteractions\Events\SocialInteractionDone;
+use Toneflix\SocialInteractions\Exception\InvalidInteractionException;
+use Toneflix\SocialInteractions\Models\SocialInteraction;
+use Toneflix\SocialInteractions\Models\SocialInteractionSave;
 
 /**
  * @mixin Model

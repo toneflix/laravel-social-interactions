@@ -1,6 +1,6 @@
 <?php
 
-namespace ToneflixCode\SocialInteractions\Models;
+namespace Toneflix\SocialInteractions\Models;
 
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;

@@ -1,10 +1,10 @@
 <?php
 
-use ToneflixCode\SocialInteractions\Tests\Models\Post;
+use Toneflix\SocialInteractions\Tests\Models\Post;
 
 test('can save item', function () {
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
     $post = Post::factory()->create();
 
     $r1 = $post->toggleSave($user);
@@ -15,7 +15,7 @@ test('can save item', function () {
 
 test('can unsave a saved item', function () {
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
     $post = Post::factory()->create();
 
     $r1 = $post->toggleSave($user);
@@ -33,7 +33,7 @@ test('can save item to list', function () {
 
     config(['social-interactions.enable_save_lists' => true]);
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
     $post = Post::factory()->create();
     $list = 'default';
 
@@ -47,7 +47,7 @@ test('can unsave item from list', function () {
 
     config(['social-interactions.enable_save_lists' => true]);
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
     $post = Post::factory()->create();
     $list = 'default';
 
@@ -64,7 +64,7 @@ test('can list saved items in a list', function () {
 
     config(['social-interactions.enable_save_lists' => true]);
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
     $list = 'default';
 
     Post::factory()->create()->toggleSaveToList($user, true, $list);
@@ -79,7 +79,7 @@ test('can get all saving list', function () {
 
     config(['social-interactions.enable_save_lists' => true]);
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
 
     Post::factory()->create()->toggleSaveToList($user, true, 'default');
     Post::factory()->create()->toggleSaveToList($user, true, 'default');
@@ -100,7 +100,7 @@ test('can delete a saved list', function () {
 
     config(['social-interactions.enable_save_lists' => true]);
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
 
     Post::factory()->create()->toggleSaveToList($user, true, 'reusable');
     Post::factory()->create()->toggleSaveToList($user, true, 'reusable');
@@ -121,7 +121,7 @@ test('can delete all saved lists', function () {
 
     config(['social-interactions.enable_save_lists' => true]);
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
 
     Post::factory()->create()->toggleSaveToList($user, true, 'reusable');
     Post::factory()->create()->toggleSaveToList($user, true, 'reusable');
@@ -138,7 +138,7 @@ test('can delete all saved lists by list name', function () {
 
     config(['social-interactions.enable_save_lists' => true]);
 
-    $user = \ToneflixCode\SocialInteractions\Tests\Models\User::factory()->create();
+    $user = \Toneflix\SocialInteractions\Tests\Models\User::factory()->create();
 
     Post::factory()->create()->toggleSaveToList($user, true, 'reusable');
     Post::factory()->create()->toggleSaveToList($user, true, 'reusable');
